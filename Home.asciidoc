@@ -6,7 +6,7 @@ ACTA 06/02/2018
 - Pablo Menéndez 
 - Sara Grimaldos
 
-# Temas tratados
+# TEMAS TRATADOS
 - Toma de contacto y creación del repositorio.
 - Primeras cuestiones sobre como vamos a llevar el proyecto.
 - Pendientes de una próxima reunión cuando tengamos más conocimiento sobre las actividades a realizar.
