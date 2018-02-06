@@ -1,0 +1,13 @@
+ACTA 06/02/2018
+
+#PRESENTES EN LA REUNIÓN
+- Esteban Montes
+- Lucía de la Granda
+- Pablo Menéndez 
+- Sara Grimaldos
+
+#Temas tratados
+-Toma de contacto y creación del repositorio.
+-Primeras cuestiones sobre como vamos a llevar el proyecto.
+-Pendientes de una próxima reunión cuando tengamos más conocimiento sobre las actividades a realizar.
+-Modificar la prueba para que compile el travis y codecov.
