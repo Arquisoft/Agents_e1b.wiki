@@ -1,8 +1,9 @@
 # Presentes en la reunión
-- Pablo Menéndez 
-- Sara Grimaldos
+
 - Esteban Montes
 - Lucía de la Granda
+- Pablo Menéndez 
+- Sara Grimaldos
 
 # Temas tratados
 - Toma de contacto y creación del repositorio.
